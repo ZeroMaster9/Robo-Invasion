@@ -14,4 +14,4 @@ This repository currently holds only the license. The Unity project files have n
 
 ## License
 
-Apache-2.0. See `LICENSE`.
+MIT. See `LICENSE`.
